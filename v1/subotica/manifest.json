@@ -1,10 +1,10 @@
 {
   "manifestVersion": 1,
   "city": "subotica",
-  "datasetVersion": "2026-12-23.2",
-  "file": "zones/2026-12-23.2.json",
-  "sha256": "5ae501be04e03527a85e547811d651f9221d0f6729b0d093de1f6e37cee950eb",
-  "bytes": 35605,
+  "datasetVersion": "2026-12-23.3",
+  "file": "zones/2026-12-23.3.json",
+  "sha256": "3167bef01c524d294a788b1b72d243b403388d9b6b306628b7217d94dd86d845",
+  "bytes": 32992,
   "minAppVersion": "0.1.0",
-  "signature": "PyGAFMHcj4OJAFGqkevI2Wio8HAdBacNMDLskNPm0yHWVNpKxjEyNvEguHwfc+nKiIdAalMsnD38QenXTOHzCw=="
+  "signature": "c5OlbtO/pHgQA6qOHA/nffjAc8n5a0F+TZzgpFDI71PfVFEp6FYOprnnsa1ZpSIwVebXr5MkVx6ExUe8/PVfAQ=="
 }
